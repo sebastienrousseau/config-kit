@@ -10,6 +10,6 @@ authors:
   - family-names: Rousseau
     given-names: Sebastien
 license: Apache-2.0 OR MIT
-version: 0.0.7
-date-released: '2026-09-10'
+version: 0.0.12
+date-released: '2026-12-13'
 repository-code: 'https://github.com/sebastienrousseau/config-kit'
