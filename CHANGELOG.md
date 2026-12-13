@@ -9,6 +9,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.0.11] - 2026-12-13
+
+### Changed
+
+- Add `.compliance.yml` L3 compliance declaration and update maintainer email
+  references to `@users.noreply.github.com`.
+- Update SHA-pinned GitHub Actions across `ci.yml`, `publish.yml`,
+  `scorecard.yml`, and `security.yml` (`actions/checkout` v7.0.1,
+  `actions/setup-node` v7.2.0, `actions/upload-artifact` v7.0.2, and
+  `github/codeql-action` v4.39.5).
+
 ## [0.0.10] - 2026-11-26
 
 ### Fixed
