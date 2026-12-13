@@ -9,6 +9,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.0.12] - 2026-12-13
+
+### Fixed
+
+- Synchronize `CITATION.cff` version and release date metadata with `package.json`.
+
 ## [0.0.11] - 2026-12-13
 
 ### Changed
